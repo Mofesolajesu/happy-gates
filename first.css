@@ -1,0 +1,138 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+    scroll-behavior: scroll;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: orange;
+  
+}
+.navbar{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+    background-color: orange;
+    color: white;
+}
+
+.logo-brand{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.brand-name{
+    font-size: 2rem;
+    font-weight: bold;
+    font-style: italic;
+    color: darkblue;
+}
+
+.nav-links{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-style: italic;
+}
+
+.nav-links a{
+    color: darkblue;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover{
+    color: red;
+}
+
+.hero{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.bg-video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+
+}
+
+.home{
+  position: relative;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.home-text{
+  background: rgba(0, 0, 0, 0.8);
+    padding: 40px 40px;
+    color: white;
+    border-radius: 10px;
+    width: 50%;
+}
+
+.episodes-section{
+    padding: 60px 80px;
+    font-size: larger;
+    text-align: center;
+}
+.episodes-section h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: darkblue;
+    font-style: italic;
+}
+
+.about-section{
+    padding: 60px 80px;
+    background-color: orange;
+    font-size: larger;
+    
+}
+.about-section h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: darkblue;
+    font-style: italic;
+}
+.about-section img{
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.subscribe-section{
+    padding: 60px 80px;
+    font-size: larger;
+    
+}
+.subscribe-section h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: darkblue;
+    font-style: italic;
+}
